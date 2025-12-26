@@ -7,13 +7,11 @@ const ClientPortal: React.FC<{ lang: Language }> = ({ lang }) => {
     <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
       <div className="max-w-md w-full bg-white rounded-3xl shadow-2xl overflow-hidden">
         <div className="bg-navy p-12 text-center relative overflow-hidden">
-          {/* Background Decorative Element */}
           <div className="absolute top-0 right-0 w-32 h-32 bg-golden/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
           
           <div className="relative z-10">
-            {/* Increased height to h-32 (128px) */}
             <img 
-              src="./logo.png" 
+              src="/logo.png" 
               alt="Powertect Logo" 
               className="h-32 w-auto mx-auto mb-8 object-contain block relative z-10"
               style={{ display: 'none' }}
@@ -30,7 +28,6 @@ const ClientPortal: React.FC<{ lang: Language }> = ({ lang }) => {
                 if (fallback) fallback.style.display = 'flex';
               }}
             />
-            {/* Fallback visible while loading */}
             <div 
               className="fallback-logo w-24 h-24 bg-golden rounded-full mx-auto mb-8 flex items-center justify-center font-bold text-navy text-4xl shadow-xl" 
             >

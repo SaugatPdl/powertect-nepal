@@ -26,9 +26,8 @@ const Header: React.FC<{ lang: Language; setLang: (l: Language) => void }> = ({ 
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-4">
           <div className="relative flex items-center justify-center">
-            {/* Increased height to h-16 (64px) */}
             <img 
-              src="./logo.png" 
+              src="/logo.png" 
               alt="Powertect Nepal" 
               className="h-16 w-auto object-contain block relative z-10"
               style={{ display: 'none' }}
@@ -115,9 +114,8 @@ const Footer: React.FC = () => {
       <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
         <div>
           <div className="flex items-center gap-4 mb-8">
-            {/* Increased footer logo height to h-16 (64px) */}
             <img 
-              src="./logo.png" 
+              src="/logo.png" 
               alt="Powertect Logo" 
               className="h-16 w-auto object-contain"
               onLoad={(e) => {
@@ -187,7 +185,6 @@ const Footer: React.FC = () => {
 const App: React.FC = () => {
   const [lang, setLang] = useState<Language>('EN');
 
-  // Scroll to top on route change
   const ScrollToTop = () => {
     const { pathname } = useLocation();
     useEffect(() => {
